@@ -2,7 +2,7 @@
 
 ## Prerequisites
 1. A GitHub organisation account.
-2. An API token (either from the organisation account or one with read/write permissions to the organisation).
+2. [An API token](../Creating-an-API-token) (either from the organisation account or one with read/write permissions to the organisation).
 3. Install the required libraries listed in `requirements.txt`
 
 
